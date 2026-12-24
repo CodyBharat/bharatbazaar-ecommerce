@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- BharatBazaar logo: shopping bag with letter B -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1e1b4b"/>
+  <path d="M24 25v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M16 25h32l-3 29H19z" fill="#f59e0b"/>
+  <text x="32" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">B</text>
+</svg>

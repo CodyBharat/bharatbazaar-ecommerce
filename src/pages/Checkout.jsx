@@ -241,7 +241,7 @@ export default function Checkout() {
 
           <section className="form-card">
             <h2>Payment Method</h2>
-            <p className="muted">Demo checkout — no real payment is processed.</p>
+            <p className="muted">Online payment gateway integration is in progress.</p>
 
             <div className="payment-options" role="radiogroup" aria-label="Payment method">
               {[

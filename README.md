@@ -1,12 +1,10 @@
 # BharatBazaar — Your Own Electronics Bazaar
 
-I built this electronics e-commerce website with React and Vite as
-my AlmaBetter capstone project (Track 1, Module 2).
+I built BharatBazaar, an electronics e-commerce website, with React
+and Vite. I focused on one category, electronics, to build a
+complete and specialised online store.
 
-I kept only one category, electronics, so the project scope stays
-focused and simple to explain.
-
-**Live link:** To be added after deployment
+**Live link:** https://bharatbazaar-theta.vercel.app
 **Made by:** Bharat Sharma
 
 ## About this project
@@ -127,4 +125,4 @@ localStorage can be used to save user data in the browser.
 ## Author
 
 **Bharat Sharma**
-AlmaBetter student. I developed this project as my capstone project.
+Full-stack developer. I designed and developed BharatBazaar end to end.

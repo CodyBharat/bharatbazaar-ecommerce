@@ -1,11 +1,11 @@
 # BharatBazaar — Your Own Electronics Bazaar
 
 I built BharatBazaar, an electronics e-commerce website, with React
-and Vite. I focused on one category, electronics, to build a
+and Vite. I focused on electronics category, to build a
 complete and specialised online store.
 
 **Live link:** https://bharatbazaar-theta.vercel.app
-**Made by:** Bharat Sharma
+**Made by:** Bharat Sharma.
 
 ## About this project
 
@@ -15,7 +15,7 @@ product details, add products to cart and wishlist, apply a promo code,
 place an order from checkout page, and see order history. I also made
 login and register pages.
 
-Right now this is only the frontend part. In my next module I will
+Right now this is only the frontend part. In future I will
 connect my own backend with Node.js, Express and MongoDB.
 
 ## Features I made
@@ -103,10 +103,6 @@ src/
   App.jsx       All routes of the website
   main.jsx      Starting file of the app
 ```
-
-## Screenshots
-
-I will add screenshots after deployment.
 
 ## What I learned
 

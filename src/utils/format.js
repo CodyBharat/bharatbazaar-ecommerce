@@ -1,8 +1,8 @@
 // Helper functions for price and date formatting.
 // DummyJSON gives price in dollars, so I converted it to rupees
-// using 1 dollar = 83 rupees for this project.
+// using 1 dollar = 100 rupees for this project.
 
-export const USD_TO_INR = 83;
+export const USD_TO_INR = 100;
 
 // Convert dollar price to rupees.
 export function toInr(usdPrice) {

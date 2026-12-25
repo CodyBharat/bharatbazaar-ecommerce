@@ -55,7 +55,7 @@ connect my own backend with Node.js, Express and MongoDB.
 ## Price note
 
 DummyJSON API gives price in dollars. I converted price to rupees
-using 1 dollar = ₹83, because this is an Indian electronics shopping website.
+using 1 dollar = ₹100, because this is an Indian electronics shopping website.
 MRP is calculated from discount percentage given by the API.
 
 ## How to run this project
